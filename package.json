@@ -1,0 +1,13 @@
+{
+  "name": "querydot",
+  "version": "1.0.0",
+  "description": "QueryDot — an oversight console for AI agents. Live roster, approval queue, action history, and waitlist, backed by an Express API.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

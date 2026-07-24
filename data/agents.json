@@ -1,0 +1,42 @@
+[
+  {
+    "id": "deploy-bot",
+    "name": "deploy-bot",
+    "task": "pushing hotfix to staging",
+    "detail": "3 of 5 checks passed",
+    "status": "running",
+    "startedAt": "2026-07-24T09:10:00.000Z"
+  },
+  {
+    "id": "inbox-triage",
+    "name": "inbox-triage",
+    "task": "drafted reply to client re: invoice #2291",
+    "detail": "awaiting your sign-off before sending",
+    "status": "needs_approval",
+    "startedAt": "2026-07-24T09:04:00.000Z"
+  },
+  {
+    "id": "research-crawler",
+    "name": "research-crawler",
+    "task": "compiled 14-source summary on Q3 pricing",
+    "detail": "saved to /reports/q3-pricing.md",
+    "status": "done",
+    "startedAt": "2026-07-24T08:58:00.000Z"
+  },
+  {
+    "id": "qa-runner",
+    "name": "qa-runner",
+    "task": "executing regression suite",
+    "detail": "214/300 tests complete",
+    "status": "running",
+    "startedAt": "2026-07-24T09:08:00.000Z"
+  },
+  {
+    "id": "social-scheduler",
+    "name": "social-scheduler",
+    "task": "waiting on research-crawler output",
+    "detail": "queued, no action needed",
+    "status": "queued",
+    "startedAt": "2026-07-24T09:11:00.000Z"
+  }
+]

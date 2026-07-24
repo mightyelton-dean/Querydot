@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QueryDot — Oversight for your AI agents</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="logo"><img src="logo.svg" alt="QueryDot logo">QueryDot</div>
+    <div class="nav-links">
+      <a href="#problem">Why</a>
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+    </div>
+    <a href="#pricing" class="nav-cta">Request access</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow" id="eyebrow-count">agents active across your workspace right now</div>
+      <h1>You run a team of AI agents. <span>Nobody's supervising them.</span></h1>
+      <p class="sub">QueryDot is the single console that watches every agent you've deployed — coding, email, research, ops — and tells you exactly what they did, what they're doing, and what's waiting on your call.</p>
+      <div class="cta-row">
+        <a href="#pricing" class="btn-primary">Request access</a>
+        <a href="#how" class="btn-secondary">See how it works</a>
+      </div>
+    </div>
+
+    <div class="roster">
+      <div class="roster-head">
+        <div class="dots"><span></span><span></span><span></span></div>
+        <div class="label">querydot://roster · live</div>
+      </div>
+      <div class="roster-body" id="roster-body">
+        <div class="log-empty" style="padding:16px; font-family: var(--mono); font-size:0.8rem;">loading roster…</div>
+      </div>
+      <div class="roster-foot" id="roster-foot">
+        <span>—</span>
+        <span>connecting…</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="problem">
+  <div class="wrap">
+    <div class="section-label">the problem</div>
+    <h2>Agent sprawl happened fast. Oversight didn't keep up.</h2>
+    <p class="section-sub">You added an agent for coding, one for your inbox, one for research — each in its own tab, each with its own logs, none of them talking to you the same way.</p>
+    <div class="problem-grid">
+      <div class="problem-card">
+        <span class="tag">blind spot</span>
+        <strong>You find out after the fact</strong>
+        <p>An agent sent an email, merged a branch, or booked a meeting — and you only learn about it scrolling back through a log nobody checks.</p>
+      </div>
+      <div class="problem-card">
+        <span class="tag">blind spot</span>
+        <strong>Every agent has its own dashboard</strong>
+        <p>Your coding agent lives in one tool, your ops agent in another. Getting a full picture means opening five tabs and cross-referencing timestamps by hand.</p>
+      </div>
+      <div class="problem-card">
+        <span class="tag">blind spot</span>
+        <strong>Approvals get buried</strong>
+        <p>The one action that actually needed your sign-off sits three scrolls down a chat log, indistinguishable from routine chatter.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="section-label">what querydot does</div>
+    <h2>One roster. Every agent. Nothing quietly slipping past you.</h2>
+    <p class="section-sub">QueryDot doesn't run your agents — it watches them, so you keep the judgment calls without doing the busywork of tracking them down.</p>
+    <div class="feat-grid">
+      <div class="feat-card">
+        <div class="icon">◇</div>
+        <h3>Unified roster</h3>
+        <p>Connect any agent — a coding assistant, an inbox bot, a research crawler — and see it alongside every other one, in the same format, in real time.</p>
+      </div>
+      <div class="feat-card">
+        <div class="icon">!</div>
+        <h3>Approval queue</h3>
+        <p>Anything an agent flags as needing your sign-off lands in one queue, ranked by how long it's been waiting — not buried in a chat transcript.</p>
+      </div>
+      <div class="feat-card">
+        <div class="icon">↺</div>
+        <h3>Full action history</h3>
+        <p>Every send, merge, purchase, or post an agent made is logged with the reasoning behind it, so "why did it do that" always has an answer.</p>
+      </div>
+      <div class="feat-card">
+        <div class="icon">▲</div>
+        <h3>Kill switch, per agent</h3>
+        <p>Pause or stop any single agent mid-task without touching the others. No more choosing between "trust it completely" and "shut everything down."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="section-label">how it works</div>
+    <h2>Three steps, then it runs in the background</h2>
+    <p class="section-sub">Setup is a one-time sequence — after that, QueryDot just watches.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="num">01</div>
+        <h3>Connect your agents</h3>
+        <p>Point QueryDot at each agent's API or webhook. Most integrations take under five minutes — no rebuilding what's already running.</p>
+      </div>
+      <div class="step">
+        <div class="num">02</div>
+        <h3>Set approval rules</h3>
+        <p>Decide what each agent can do freely and what needs your sign-off first — spending limits, external sends, production deploys, whatever matters to you.</p>
+      </div>
+      <div class="step">
+        <div class="num">03</div>
+        <h3>Watch the roster</h3>
+        <p>From here it's a live feed. Approve what needs you, ignore what doesn't, and check the history whenever you need to know what happened and why.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="log">
+  <div class="wrap">
+    <div class="section-label">action history</div>
+    <h2>Every approval and pause, timestamped</h2>
+    <p class="section-sub">This feed is live — approve or pause an agent above and it appears here immediately, pulled straight from the backend.</p>
+    <div class="log-strip" id="history-strip">
+      <div class="log-empty">No actions yet — approve or pause an agent above to see it logged here.</div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <div class="section-label">pricing</div>
+    <h2>Start free. Add agents as your roster grows.</h2>
+    <p class="section-sub">All plans include the full approval queue and action history — pricing scales with how many agents you're watching.</p>
+    <div class="price-grid">
+      <div class="price-card">
+        <div class="plan">solo</div>
+        <div class="amount">$0<span>/mo</span></div>
+        <div class="desc">For one person keeping an eye on a couple of agents.</div>
+        <ul>
+          <li>Up to 3 connected agents</li>
+          <li>Live roster + approval queue</li>
+          <li>7-day action history</li>
+        </ul>
+        <button class="btn-secondary plan-select" data-plan="solo">Start free</button>
+      </div>
+      <div class="price-card featured">
+        <div class="plan">team</div>
+        <div class="amount">$29<span>/mo</span></div>
+        <div class="desc">For a small team running agents across several tools.</div>
+        <ul>
+          <li>Up to 20 connected agents</li>
+          <li>Shared roster across teammates</li>
+          <li>90-day action history</li>
+          <li>Per-agent kill switch</li>
+        </ul>
+        <button class="btn-primary plan-select" data-plan="team">Request access</button>
+      </div>
+      <div class="price-card">
+        <div class="plan">scale</div>
+        <div class="amount">Custom</div>
+        <div class="desc">For orgs running agents across many teams and tools.</div>
+        <ul>
+          <li>Unlimited agents</li>
+          <li>Custom approval workflows</li>
+          <li>Unlimited history + audit export</li>
+          <li>Dedicated support</li>
+        </ul>
+        <button class="btn-secondary plan-select" data-plan="scale">Talk to us</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta" style="border-bottom:none;">
+  <div class="wrap">
+    <div class="section-label" style="text-align:center;">get started</div>
+    <h2>Know what your agents are doing. All of them. All the time.</h2>
+    <p class="section-sub">Join the waitlist and we'll set up your roster the day access opens.</p>
+    <form class="waitlist-form" id="waitlist-form">
+      <input type="email" id="waitlist-email" placeholder="you@company.com" required>
+      <button type="submit" class="btn-primary">Join waitlist</button>
+    </form>
+    <div class="form-note" id="waitlist-note"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="logo"><img src="logo.svg" alt="QueryDot logo">QueryDot</div>
+    <div class="flinks">
+      <a href="#problem">Why</a>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+    </div>
+    <div>© 2026 QueryDot. All agents accounted for.</div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
